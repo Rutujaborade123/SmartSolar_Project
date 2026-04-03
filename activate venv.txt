@@ -1,0 +1,9 @@
+C:\Users\Rutuja\Downloads\Solar_Project (2)>python -m venv venv
+
+C:\Users\Rutuja\Downloads\Solar_Project (2)>venv\Scripts\activate
+
+(venv) C:\Users\Rutuja\Downloads\Solar_Project (2)>pip install -r requirements.txt
+
+(venv) C:\Users\Rutuja\Downloads\Solar_Project (2)>cd Solar_Project
+
+(venv) C:\Users\Rutuja\Downloads\Solar_Project (2)\Solar_Project>python app.py
