@@ -7,3 +7,5 @@ C:\Users\Rutuja\Downloads\Solar_Project (2)>venv\Scripts\activate
 (venv) C:\Users\Rutuja\Downloads\Solar_Project (2)>cd Solar_Project
 
 (venv) C:\Users\Rutuja\Downloads\Solar_Project (2)\Solar_Project>python app.py
+
+just checking there is change in github or not
